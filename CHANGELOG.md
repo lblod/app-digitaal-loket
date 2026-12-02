@@ -3,11 +3,12 @@
 # Unreleased
 - Show harvest metadata in frontend [DL-7436]
 - Add `check-url-service` to show accessibility of url [DL-7568]
+- Bump `worship-decisions-cross-reference` [DL-7690]
 
 ## Deploy notes
 ```
 drc restart resource dispatcher
-drc up -d loket check-url dispatcher database
+drc up -d loket check-url dispatcher database worship-decisions-cross-reference
 ```
 # v1.229.5 (2026-11-25)
 - Bump `download-url-service` to 1.3.1 to trust the new GlobalSign R46 certificate chain [DL-7701]

@@ -391,7 +391,7 @@ services:
     restart: always
     logging: *default-logging
   worship-decisions-cross-reference:
-    image: lblod/worship-decisions-cross-reference-service:0.5.2
+    image: lblod/worship-decisions-cross-reference-service:0.7.0
     labels:
       - "logging=true"
     restart: always
