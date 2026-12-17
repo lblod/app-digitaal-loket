@@ -522,7 +522,7 @@ services:
     restart: always
     logging: *default-logging
   check-url:
-    image: lblod/check-url-service:0.2.0
+    image: lblod/check-url-service:0.2.1
     networks:
       - check-url-net
     environment:
