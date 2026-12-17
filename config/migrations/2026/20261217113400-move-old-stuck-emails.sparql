@@ -1,0 +1,19 @@
+PREFIX nmo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nmo#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+DELETE {
+  GRAPH ?g {
+    ?email nmo:isPartOf <http://data.lblod.info/id/mail-folders/4> .
+  }
+}
+INSERT {
+  GRAPH ?g {
+    ?email nmo:isPartOf <http://data.lblod.info/id/mail-folders/6> .
+  }
+}
+WHERE {
+  GRAPH ?g {
+    ?email a nmo:Email ;
+      nmo:isPartOf <http://data.lblod.info/id/mail-folders/4> .
+  }
+}
