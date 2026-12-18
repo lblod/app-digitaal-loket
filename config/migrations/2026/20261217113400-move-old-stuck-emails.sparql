@@ -14,6 +14,8 @@ INSERT {
 WHERE {
   GRAPH ?g {
     ?email a nmo:Email ;
-      nmo:isPartOf <http://data.lblod.info/id/mail-folders/4> .
+      nmo:isPartOf <http://data.lblod.info/id/mail-folders/4> ;
+      nmo:sentDate ?sentDate .
+    FILTER(?sentDate < (NOW() - "P7D"^^xsd:duration))
   }
 }
