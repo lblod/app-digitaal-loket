@@ -4,14 +4,15 @@
 - Show harvest metadata in frontend [DL-7436]
 - Add `check-url-service` to show accessibility of url [DL-7568]
 - Bump `worship-decisions-cross-reference` [DL-7690]
+- Bump `deliver-email-service` [DL-7754]
 
 ## Deploy notes
 
 Remove the image override for the `worship-decisions-cross-reference` from the `docker-compose.override.yml` on PROD.
 
 ```
-drc restart resource dispatcher database
-drc up -d loket check-url dispatcher database worship-decisions-cross-reference
+drc restart resource dispatcher database migrations
+drc up -d loket check-url dispatcher database worship-decisions-cross-reference deliver-email-service
 ```
 # v1.229.5 (2026-11-25)
 - Bump `download-url-service` to 1.3.1 to trust the new GlobalSign R46 certificate chain [DL-7701]
