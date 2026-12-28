@@ -1,5 +1,12 @@
 # Changelog
 
+# v1.230.1 (2026-12-28)
+- Bump `deliver-email-service`: redirect fix [DL-7754]
+
+## Deploy notes
+```
+drc up -d check-url
+```
 # v1.230.0 (2026-12-21)
 - Show harvest metadata in frontend [DL-7436]
 - Add `check-url-service` to show accessibility of url [DL-7568]
