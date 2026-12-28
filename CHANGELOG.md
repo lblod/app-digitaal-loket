@@ -5,10 +5,11 @@
 - Add `check-url-service` to show accessibility of url [DL-7568]
 - Bump `worship-decisions-cross-reference` [DL-7690]
 - Bump `deliver-email-service` [DL-7754]
+- Add new report `failedEmailsOfDay` which lists failed emails of the previous day, only generated when failed emails are found [DL-7756]
 
 ## Deploy notes
 ```
-drc restart resource dispatcher database migrations
+drc restart resource dispatcher database migrations report-generation
 drc up -d loket check-url dispatcher database worship-decisions-cross-reference deliver-email-service
 ```
 # v1.229.5 (2026-11-25)
