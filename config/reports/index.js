@@ -20,6 +20,7 @@ import toezichtTaxRegulationSubmissionReport from './toezicht-tax-regulation-sub
 import linksBetweenWorshipServicesAndAdminUnitsReport from './links-between-worship-services-and-admin-units-report';
 import virusScanReport from './virusScanReport';
 import recentEmailsInFailbox from './recentEmailsInFailboxReport';
+import failedEmailsOfDay from './failedEmailsOfDayReport';
 
 //Worship reports
 import bedienaren from './worship/bedienaren';
@@ -56,6 +57,7 @@ export default [
   linksBetweenWorshipServicesAndAdminUnitsReport,
   virusScanReport,
   recentEmailsInFailbox,
+  failedEmailsOfDay,
 
   //Worship reports
   bedienaren,
