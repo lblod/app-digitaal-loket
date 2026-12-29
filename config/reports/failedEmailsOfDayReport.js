@@ -2,11 +2,11 @@ import { generateReportFromData } from '../helpers.js';
 import { querySudo as query } from '@lblod/mu-auth-sudo';
 
 export default {
-  cronPattern: '0 56 8 * * *',
+  cronPattern: '0 45 0 * * *',
   name: 'failedEmailsOfDay',
   execute: async () => {
     const reportData = {
-      title: 'Lijst gefaalde e-mails van de vorige dag',
+      title: 'Failed emails report',
       description:
         'Lists all emails that failed to be delivered on the previous day. The report is only generated when failed emails are found.',
       filePrefix: 'failed-emails-of-day'
